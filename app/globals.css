@@ -39,7 +39,7 @@ header.topo nav a {
 }
 header.topo nav a:hover { border-color: var(--amb); color: var(--txt); }
 header.topo nav a[aria-current="page"] {
-  background: var(--amb); color: #1a1206; border-color: var(--amb); font-weight: 600;
+  background: var(--amb); color: #0a0a14; border-color: var(--amb); font-weight: 600;
 }
 
 .grade {
@@ -70,7 +70,7 @@ header.topo nav a[aria-current="page"] {
   position: absolute; top: 8px; left: 8px; background: #0009; color: var(--txt);
   font-size: 10.5px; letter-spacing: .5px; border-radius: 99px; padding: 1px 7px;
 }
-.card .capa .n.ok { background: var(--amb); color: #1a1206; font-weight: 600; }
+.card .capa .n.ok { background: var(--amb); color: #0a0a14; font-weight: 600; }
 /* O selo do clipe é a resposta à pergunta que o card faz: tem vídeo aqui? */
 .card .capa .temclipe {
   position: absolute; bottom: 8px; right: 8px; background: #000a; color: var(--txt);
@@ -110,7 +110,7 @@ header.topo nav a[aria-current="page"] {
   position: absolute; top: 6px; left: 6px; background: #0009; color: var(--txt);
   font-size: 10.5px; letter-spacing: .5px; border-radius: 99px; padding: 1px 7px;
 }
-.duas .n.ok { background: var(--amb); color: #1a1206; font-weight: 600; }
+.duas .n.ok { background: var(--amb); color: #0a0a14; font-weight: 600; }
 
 .pill {
   display: inline-block; font-size: 11px; border: 1px solid var(--linha);

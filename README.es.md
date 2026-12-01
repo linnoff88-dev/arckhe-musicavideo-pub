@@ -7,7 +7,7 @@ los clips, las pistas y las portadas servidos desde Hugging Face; el panel, en V
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-musicavideo-pub/guia/es/**
 
 No confundir con **el panel** — ese es el local (`musicavideo painel`,
 `ARCKHÉ MUSICAVIDEO V1.x.x`), donde se escucha, se compara, se envía a la papelera y

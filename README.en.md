@@ -7,7 +7,7 @@ the clips, tracks, and covers served from Hugging Face, with the dashboard on Ve
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-musicavideo-pub/guia/en/**
 
 Don’t confuse it with **the dashboard** — that’s the local one (`musicavideo painel`,
 `ARCKHÉ MUSICAVIDEO V1.x.x`), where you listen, compare, send items to the trash, and
