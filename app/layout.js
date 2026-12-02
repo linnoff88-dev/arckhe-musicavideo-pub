@@ -33,8 +33,8 @@ export default function RootLayout({ children }) {
             <a className="marca club" href="https://ARCKHÉ AI" target="_blank" rel="noopener">
               ARCKHÉ AI
             </a>
-            <a className="marca pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">
-              ARCKHÉ.PRO
+            <a className="marca pro" href="https://ARCKHÉ AI" target="_blank" rel="noopener">
+              ARCKHÉ AI
             </a>
             {/* O canal onde os clipes viram vídeo publicado. É o destino final
                 de tudo que está nesta página — sai daqui e vai para lá. */}

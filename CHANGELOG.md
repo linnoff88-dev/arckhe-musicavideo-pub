@@ -36,7 +36,7 @@
 - **O texto vem no repo.** O manifesto (títulos, letras, prompts, decupagem e as
   análises) vive em `data/manifest.json` e viaja no build: a página desenha sem
   depender de rede. No Hugging Face fica só mídia.
-- **Topo com as três casas**: ARCKHÉ AI (azul), ARCKHÉ.PRO (preto e branco) e o
+- **Topo com as três casas**: ARCKHÉ AI (azul), ARCKHÉ AI (preto e branco) e o
   canal @amoanimais2k (vermelho), cada um na cor da sua marca.
 
 ## 2.0.0 — 2026-08-27
