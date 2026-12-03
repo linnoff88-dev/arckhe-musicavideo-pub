@@ -28,7 +28,7 @@ painel local  --aprova-->  publica-hf  -->  dataset no Hugging Face
                                    musicavideo likes  -->  painel local
 ```
 
-- **Arquivos:** dataset público `Inematds/musicavideo-acervo`. Os `<video>` e
+- **Arquivos:** dataset público `ARCKHÉ AI/musicavideo-acervo`. Os `<video>` e
   `<audio>` buscam direto lá — o `resolve/main` do HF serve range request
   (verificado: HTTP 206 com `Content-Range` num mp4 de 101 MB), então a barra do
   vídeo navega sem proxy nenhum. Esta app nunca serve mídia.
