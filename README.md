@@ -4,7 +4,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-A **vitrine** do acervo do [musicavideo](https://github.com/linnoff88-dev/musicavideo):
+A **vitrine** do acervo do [musicavideo](https://github.com/linnoff88-dev/arckhe-musicavideo):
 os clipes, as faixas e as capas servidos do Hugging Face, o painel na Vercel.
 
 ## 📖 Guia de uso

@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-The **showcase** for the [musicavideo](https://github.com/linnoff88-dev/musicavideo) collection:
+The **showcase** for the [musicavideo](https://github.com/linnoff88-dev/arckhe-musicavideo) collection:
 the clips, tracks, and covers served from Hugging Face, with the dashboard on Vercel.
 
 ## 📖 User guide

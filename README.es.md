@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-La **vitrina** del acervo de [musicavideo](https://github.com/linnoff88-dev/musicavideo):
+La **vitrina** del acervo de [musicavideo](https://github.com/linnoff88-dev/arckhe-musicavideo):
 los clips, las pistas y las portadas servidos desde Hugging Face; el panel, en Vercel.
 
 ## 📖 Guía de uso
