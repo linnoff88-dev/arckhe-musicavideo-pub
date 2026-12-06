@@ -1,4 +1,4 @@
-[![arckhe-musicavideo-pub — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-musicavideo-pub/)
+[![arckhe-musicavideo-pub — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-musicavideo-pub/guia/)
 
 # musicavideo-pub — ARCKHÉ AI MUSICAVIDEO V2.x.x
 
